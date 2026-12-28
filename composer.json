@@ -37,11 +37,11 @@
         "amphp/file": "^4",
         "amphp/sync": "^2.0",
         "fabpot/amphp-sqlite3": "^1.1",
-        "illuminate/database": "^9.0",
-        "illuminate/events": "^9.0",
+        "illuminate/database": "^13.0",
+        "illuminate/events": "^13.0",
         "monolog/monolog": "^3.0",
         "vlucas/phpdotenv": "^5.0",
-        "symfony/console": "^6.0",
+        "symfony/console": "^7.0",
         "afaztech/neili": "^4.0.1"
     },
     "require-dev": {
@@ -62,7 +62,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.9.x-dev"
+            "dev-main": "0.10.x-dev"
         }
     },
     "minimum-stability": "stable",
